@@ -1,0 +1,3 @@
+from schemas.plan_entitlement_create import PlanEntitlementCreate
+
+PlanEntitlementUpdate = PlanEntitlementCreate.as_optional("PlanEntitlementUpdate")

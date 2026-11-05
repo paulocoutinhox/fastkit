@@ -1,0 +1,3 @@
+from schemas.content_category_create import ContentCategoryCreate
+
+ContentCategoryUpdate = ContentCategoryCreate.as_optional("ContentCategoryUpdate")

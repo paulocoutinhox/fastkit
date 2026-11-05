@@ -1,0 +1,11 @@
+{% extends "email/base.html" %}
+
+{% block content %}
+<p style="margin: 0 0 16px">{{ t("email.sign-in-code-lead") }}</p>
+
+<p style="margin: 0 0 16px; padding: 16px; background: #f1f5f9; border-radius: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 32px; font-weight: 600; letter-spacing: 6px; text-align: center">{{ code }}</p>
+
+<p style="margin: 0 0 16px">{{ t("email.sign-in-code-expiry", minutes=minutes) }}</p>
+
+<p style="margin: 0; color: #64748b">{{ t("email.sign-in-code-ignore") }}</p>
+{% endblock %}

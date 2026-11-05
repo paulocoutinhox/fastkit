@@ -1,0 +1,3 @@
+from schemas.user_group_member_create import UserGroupMemberCreate
+
+UserGroupMemberUpdate = UserGroupMemberCreate.as_optional("UserGroupMemberUpdate")

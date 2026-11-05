@@ -1,0 +1,3 @@
+from schemas.external_product_create import ExternalProductCreate
+
+ExternalProductUpdate = ExternalProductCreate.as_optional("ExternalProductUpdate")
